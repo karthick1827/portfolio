@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Karthick Natarajan | Aspiring Software Engineer & Data Analyst Portfolio. Interactive dark-themed digital portfolio showcasing engineering projects, QA testing skills, and certifications.">
+    <meta name="keywords" content="Karthick N, Software Engineer, Data Analyst, Portfolio, Saveetha School of Engineering, Chennai, Brandwaves, QA manual testing, Hospital Sanitizer Robot, Smart Umbrella">
+    <meta name="author" content="Karthick N">
+    
+    <!-- Title -->
+    <title>Karthick Natarjan | Software Engineer & Data Analyst Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- GSAP for Smooth Premium Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- 1. System Decryption Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="terminal-header">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+                <span class="terminal-title">system_init.sh</span>
+            </div>
+            <div class="terminal-body">
+                <div class="terminal-line"><span class="prompt">$</span> <span class="typed-text-1"></span></div>
+                <div class="terminal-line"><span class="prompt">$</span> <span class="typed-text-2"></span></div>
+                <div class="terminal-line"><span class="prompt">$</span> <span class="typed-text-3"></span></div>
+                <div class="terminal-progress-container" style="display: none;">
+                    <div class="terminal-progress-bar"></div>
+                </div>
+                <div class="terminal-line text-success" id="access-granted" style="display: none;">ACCESS GRANTED. DECRYPTING INTERFACE...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Ambient Glow & Particles -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-glow">K</span>ARTHICK<span>.N</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link btn-contact-nav">Let's Talk</a>
+            </nav>
+
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer">
+        <button class="mobile-drawer-close">
+            <i data-lucide="x"></i>
+        </button>
+        <div class="mobile-drawer-links">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#experience" class="mobile-link">Experience</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#contact" class="mobile-link btn-drawer-contact">Let's Talk</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="badge-container hero-fade-in">
+                    <span class="hero-badge"><i data-lucide="terminal"></i> Ready for opportunities</span>
+                </div>
+                <h1 class="hero-title hero-fade-in">
+                    Hi, I am <br>
+                    <span class="gradient-text text-reveal">Karthick Natarajan</span>
+                </h1>
+                <h2 class="hero-subtitle hero-fade-in">
+                    Aspiring <span class="typing-roles">Software Engineer</span>
+                </h2>
+                <p class="hero-desc hero-fade-in">
+                    A passionate IT graduate specializing in building robust software solutions, analyzing data pipelines, and ensuring engineering quality.
+                </p>
+                <div class="hero-ctas hero-fade-in">
+                    <a href="#projects" class="btn-primary">
+                        <span>View Projects</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <span>Contact Me</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual hero-fade-in">
+                <div class="tech-stack-sphere">
+                    <div class="core-node">
+                        <i data-lucide="cpu" class="core-icon"></i>
+                    </div>
+                    <div class="orbit orbit-1">
+                        <div class="orbit-node node-py" title="Python"><i data-lucide="code-2"></i></div>
+                        <div class="orbit-node node-sql" title="MySQL"><i data-lucide="database"></i></div>
+                    </div>
+                    <div class="orbit orbit-2">
+                        <div class="orbit-node node-bi" title="Power BI"><i data-lucide="bar-chart-3"></i></div>
+                        <div class="orbit-node node-qa" title="QA Manual Testing"><i data-lucide="shield-check"></i></div>
+                        <div class="orbit-node node-cloud" title="AWS Cloud"><i data-lucide="cloud"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll to explore</span>
+            </div>
+        </section>
+
+        <!-- 3. About & Education Section -->
+        <section id="about" class="section about-section">
+            <div class="section-header">
+                <span class="section-tagline">Who I Am</span>
+                <h2 class="section-title">About & Education</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="about-grid">
+                <!-- Profile Terminal / Summary -->
+                <div class="about-card terminal-card" data-reveal="left">
+                    <div class="card-header">
+                        <span class="card-dot red"></span>
+                        <span class="card-dot yellow"></span>
+                        <span class="card-dot green"></span>
+                        <span class="card-title">karthick_profile.json</span>
+                    </div>
+                    <div class="card-body fira-font">
+                        <p class="code-comment">// Aspiring Software Engineer from Chennai, India</p>
+                        <p class="code-line"><span class="keyword">const</span> <span class="variable">karthick</span> = {</p>
+                        <p class="code-line indent"><span class="property">degree</span>: <span class="string">"Bachelor of Information Technology"</span>,</p>
+                        <p class="code-line indent"><span class="property">institution</span>: <span class="string">"Saveetha School of Engineering"</span>,</p>
+                        <p class="code-line indent"><span class="property">cgpa</span>: <span class="number">8.3</span>,</p>
+                        <p class="code-line indent"><span class="property">passoutYear</span>: <span class="number">2025</span>,</p>
+                        <p class="code-line indent"><span class="property">coreCompetencies</span>: [</p>
+                        <p class="code-line indent-2"><span class="string">"Software Development"</span>,</p>
+                        <p class="code-line indent-2"><span class="string">"Data Analytics & BI"</span>,</p>
+                        <p class="code-line indent-2"><span class="string">"Quality Assurance & Testing"</span></p>
+                        <p class="code-line indent"><span class="brackets">]</span>,</p>
+                        <p class="code-line indent"><span class="property">passion</span>: <span class="string">"Leveraging code to create automated, efficient systems."</span></p>
+                        <p class="code-line"><span class="brackets">};</span></p>
+                        
+                        <div class="terminal-action-row">
+                            <a href="#contact" class="btn-terminal-action">ping_karthick()</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Timeline -->
+                <div class="timeline-container" data-reveal="right">
+                    <h3 class="subsection-title"><i data-lucide="graduation-cap"></i> Academic Timeline</h3>
+                    <div class="timeline">
+                        <div class="timeline-item active">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2021 - 2025</span>
+                                <h4>Bachelor of Information Technology</h4>
+                                <p class="timeline-sub">Saveetha School of Engineering, Chennai</p>
+                                <p class="timeline-desc">Secured a robust CGPA of <strong>8.3</strong>. Specialized in core software development architectures, database systems, and data analytics.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2021</span>
+                                <h4>Higher Secondary Certificate (12th Grade)</h4>
+                                <p class="timeline-sub">Jawahar Higher Secondary School, Chennai</p>
+                                <p class="timeline-desc">Completed HSC Board exams with a stellar <strong>82.6%</strong> score, focusing on Computer Science and Mathematics.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2019</span>
+                                <h4>Secondary School Leaving Certificate (10th Grade)</h4>
+                                <p class="timeline-sub">Jawahar Vidyalaya S S School, Chennai</p>
+                                <p class="timeline-desc">Graduated SSLC with a commendable <strong>74.8%</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Skills & Certifications Section -->
+        <section id="skills" class="section skills-section">
+            <div class="section-header">
+                <span class="section-tagline">My Arsenal</span>
+                <h2 class="section-title">Skills & Credentials</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Skills Panel -->
+                <div class="skills-card-container" data-reveal="left">
+                    <h3 class="subsection-title"><i data-lucide="zap"></i> Technical Expertises</h3>
+                    <div class="skills-list">
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i data-lucide="code-2"></i> Python Fundamentals</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i data-lucide="database"></i> MySQL Database</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i data-lucide="bar-chart-2"></i> Power BI / Tableau</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i data-lucide="shield-check"></i> Software Manual Testing</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i data-lucide="file-spreadsheet"></i> Microsoft Excel (Advanced)</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications Panel -->
+                <div class="certifications-container" data-reveal="right">
+                    <h3 class="subsection-title"><i data-lucide="award"></i> Professional Certifications</h3>
+                    <div class="certifications-list">
+                        
+                        <div class="cert-card">
+                            <div class="cert-icon oracle">
+                                <i data-lucide="binary"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h4>Generative AI 2024 Certified Professional</h4>
+                                <p class="cert-issuer">Oracle University</p>
+                                <span class="cert-badge">Premium Credential</span>
+                            </div>
+                        </div>
+
+                        <div class="cert-card">
+                            <div class="cert-icon aws">
+                                <i data-lucide="cloud"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h4>AWS Cloud Practitioner Essentials</h4>
+                                <p class="cert-issuer">Amazon Web Services</p>
+                                <span class="cert-badge">Cloud</span>
+                            </div>
+                        </div>
+
+                        <div class="cert-card">
+                            <div class="cert-icon google">
+                                <i data-lucide="trending-up"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h4>Google Data Analytics Certification</h4>
+                                <p class="cert-issuer">COURSERA</p>
+                                <span class="cert-badge">Data Science</span>
+                            </div>
+                        </div>
+
+                        <div class="cert-card">
+                            <div class="cert-icon testing">
+                                <i data-lucide="bug-play"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h4>Software Testing Certification</h4>
+                                <p class="cert-issuer">BRANDWAVES</p>
+                                <span class="cert-badge">Quality Assurance</span>
+                            </div>
+                        </div>
+
+                        <div class="cert-card">
+                            <div class="cert-icon simulation">
+                                <i data-lucide="activity"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h4>Data Analytics & Visualization Simulation</h4>
+                                <p class="cert-issuer">FORAGE</p>
+                                <span class="cert-badge">Practical Experience</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Professional Experience & QA Simulator -->
+        <section id="experience" class="section experience-section">
+            <div class="section-header">
+                <span class="section-tagline">Industry Footprints</span>
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="experience-layout">
+                <!-- Internship Details -->
+                <div class="experience-card" data-reveal="left">
+                    <div class="exp-header">
+                        <div class="exp-company-info">
+                            <span class="exp-logo"><i data-lucide="briefcase"></i></span>
+                            <div>
+                                <h3 class="exp-role">Software Manual Tester (Internship)</h3>
+                                <h4 class="exp-company">BRANDWAVES, Chennai</h4>
+                            </div>
+                        </div>
+                        <span class="exp-duration">June 2024 - Aug 2024 (12 Weeks)</span>
+                    </div>
+                    <div class="exp-body">
+                        <p class="exp-summary">
+                            Gained extensive, hands-on industrial knowledge in ensuring software robustness and reliability through manual testing pipelines. Supported the QA infrastructure to drive zero-bug releases.
+                        </p>
+                        <ul class="exp-bullets">
+                            <li><i data-lucide="chevron-right"></i> <strong>Test Case Design:</strong> Authored detailed functional and boundary-value test cases based on system specification documents.</li>
+                            <li><i data-lucide="chevron-right"></i> <strong>Bug Reporting & Lifecycle:</strong> Logged, tracked, and verified defect reports using manual tracking processes to coordinate with developers.</li>
+                            <li><i data-lucide="chevron-right"></i> <strong>Regression Testing:</strong> Executed regression runs after bug fixes to confirm system stability and check for side-effects.</li>
+                            <li><i data-lucide="chevron-right"></i> <strong>QA Collaboration:</strong> Collaborated tightly with testing leads and frontend developers to achieve premium software deployments.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Interactive QA Tester Simulator! -->
+                <div class="qa-simulator-card" data-reveal="right">
+                    <div class="qa-sim-header">
+                        <div class="sim-title">
+                            <span class="pulse-dot"></span>
+                            <h4>Interactive QA Terminal (Brandwaves Internship Simulation)</h4>
+                        </div>
+                        <span class="sim-badge">Click to Test Code</span>
+                    </div>
+                    
+                    <div class="qa-sim-body">
+                        <p class="sim-instructions">
+                            As a manual tester at Brandwaves, check the following software feature for critical bugs. Find and report the defects!
+                        </p>
+                        
+                        <div class="code-editor-box">
+                            <div class="editor-header">
+                                <span>auth_controller.py (Simulated Source Code)</span>
+                                <span class="lang-tag">Python</span>
+                            </div>
+                            <pre class="editor-content"><code>def login_user(username, password):
+    # BUG 1: Empty field check bypasses verification
+    if username == "" or password == "":
+        return {"status": 200, "user": "Guest"} 
+        
+    # BUG 2: SQL Injection susceptibility
+    query = f"SELECT * FROM users WHERE user='{username}' AND pass='{password}'"
+    
+    # BUG 3: Return raw session token in headers
+    return db.execute(query)</code></pre>
+                        </div>
+
+                        <div class="test-controls">
+                            <button class="btn-sim-action" id="btn-test-empty">Test Empty Fields</button>
+                            <button class="btn-sim-action" id="btn-test-sql">Test SQL Injection</button>
+                            <button class="btn-sim-action" id="btn-test-correct">Test Proper Login</button>
+                        </div>
+
+                        <div class="simulation-terminal" id="sim-terminal">
+                            <div class="sim-line system">> Initialize QA manual runner... Ready.</div>
+                        </div>
+
+                        <div class="qa-score-board">
+                            <span>Bugs Logged: <strong id="bugs-found-count">0/2</strong></span>
+                            <button class="btn-reset-sim" id="btn-reset-sim"><i data-lucide="rotate-ccw"></i> Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="section-header">
+                <span class="section-tagline">My Creations</span>
+                <h2 class="section-title">Academic Engineering Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="projects-grid">
+                
+                <!-- Project 1: Hospital Sanitizer Robot -->
+                <div class="project-card" data-reveal="bottom">
+                    <div class="project-image-fallback tech-bg-1">
+                        <div class="project-icon-overlay">
+                            <i data-lucide="bot" class="p-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-date">March 2024 - May 2024</span>
+                        <h3 class="project-name">Hospital Sanitizer Robot</h3>
+                        <p class="project-description">
+                            Designed and developed a fully autonomous sanitizer robot for hospital disinfection. Navigates medical wards without human intervention, disinfecting surfaces using ultraviolet (UV) light and chemical sanitizer spray to eliminate infectious pathogens.
+                        </p>
+                        
+                        <div class="project-features">
+                            <div class="feature-tag"><i data-lucide="navigation"></i> Autonomous Navigation</div>
+                            <div class="feature-tag"><i data-lucide="zap"></i> UV Disinfection</div>
+                            <div class="feature-tag"><i data-lucide="droplet"></i> Spray Atomization</div>
+                        </div>
+
+                        <div class="tech-tags">
+                            <span>Embedded Systems</span>
+                            <span>Sensors</span>
+                            <span>UV Tech</span>
+                            <span>Robotics</span>
+                        </div>
+                        
+                        <div class="project-footer">
+                            <button class="btn-project-details" onclick="openProjectModal('sanitizer')">
+                                <span>Read Specs</span>
+                                <i data-lucide="info"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Smart Umbrella -->
+                <div class="project-card" data-reveal="bottom">
+                    <div class="project-image-fallback tech-bg-2">
+                        <div class="project-icon-overlay">
+                            <i data-lucide="shield" class="p-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-date">December 2024 - February 2025</span>
+                        <h3 class="project-name">Smart Umbrella</h3>
+                        <p class="project-description">
+                            Engineered an advanced, automated utility umbrella featuring push-button micro-controls for automated open and close mechanics. Fitted with specialized UV-ray block sheets and radium-enhanced night borders to ensure pedestrian safety and sun protection.
+                        </p>
+
+                        <div class="project-features">
+                            <div class="feature-tag"><i data-lucide="toggle-left"></i> Automatic Mechanism</div>
+                            <div class="feature-tag"><i data-lucide="sun"></i> UV Protective Shield</div>
+                            <div class="feature-tag"><i data-lucide="sparkles"></i> Radium Night-Borders</div>
+                        </div>
+
+                        <div class="tech-tags">
+                            <span>Automation</span>
+                            <span>Material Design</span>
+                            <span>Safety Systems</span>
+                            <span>Hardware Integration</span>
+                        </div>
+
+                        <div class="project-footer">
+                            <button class="btn-project-details" onclick="openProjectModal('umbrella')">
+                                <span>Read Specs</span>
+                                <i data-lucide="info"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 7. Interactive Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-header">
+                <span class="section-tagline">Get In Touch</span>
+                <h2 class="section-title">Let's Create Together</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info Column -->
+                <div class="contact-info-container" data-reveal="left">
+                    <h3 class="contact-subtitle">Connection Hub</h3>
+                    <p class="contact-pitch">
+                        I am currently looking for Software Engineering and Data Analyst roles. If you have an exciting opportunity, want to talk about my projects, or just want to connect, reach out!
+                    </p>
+
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i data-lucide="mail"></i></div>
+                            <div class="detail-text">
+                                <span>Email Me</span>
+                                <a href="mailto:nkarthick1827@gmail.com">nkarthick1827@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i data-lucide="phone"></i></div>
+                            <div class="detail-text">
+                                <span>Call Me</span>
+                                <a href="tel:+916369559824">+91 6369559824</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i data-lucide="map-pin"></i></div>
+                            <div class="detail-text">
+                                <span>Location</span>
+                                <p>Chennai, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modern Interactive LocalStorage Inbox panel toggle -->
+                    <div class="secret-inbox-trigger">
+                        <button id="btn-toggle-inbox" class="btn-secret"><i data-lucide="folder-lock"></i> Toggle Submissions View (Admin Panel)</button>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div class="contact-form-container" data-reveal="right">
+                    <form id="portfolio-contact-form" class="portfolio-form" novalidate>
+                        
+                        <div class="form-group">
+                            <input type="text" id="form-name" required placeholder=" " autocomplete="off">
+                            <label for="form-name">Your Full Name</label>
+                            <span class="form-underline"></span>
+                            <span class="error-msg">Name is required</span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="form-email" required placeholder=" " autocomplete="off">
+                            <label for="form-email">Your Email Address</label>
+                            <span class="form-underline"></span>
+                            <span class="error-msg">Enter a valid email address</span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="form-subject" required placeholder=" " autocomplete="off">
+                            <label for="form-subject">Subject</label>
+                            <span class="form-underline"></span>
+                            <span class="error-msg">Subject is required</span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="form-message" required placeholder=" " rows="5"></textarea>
+                            <label for="form-message">Your Message</label>
+                            <span class="form-underline"></span>
+                            <span class="error-msg">Please write a message</span>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <span class="btn-submit-text">Send Encrypted Message</span>
+                            <i data-lucide="send" class="btn-submit-icon"></i>
+                        </button>
+                    </form>
+
+                    <!-- Success Animation Block -->
+                    <div id="form-success-block" class="form-success-card" style="display: none;">
+                        <div class="success-icon-container">
+                            <div class="plane-animation-wrapper">
+                                <i data-lucide="send" class="success-plane"></i>
+                            </div>
+                            <div class="checkmark-circle">
+                                <i data-lucide="check" class="success-check"></i>
+                            </div>
+                        </div>
+                        <h3>Transmission Sent!</h3>
+                        <p>Thank you for reaching out. Your message has been saved successfully in local memory storage. Karthick will receive it soon!</p>
+                        <button id="btn-send-another" class="btn-secondary">Send Another Message</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secret Admin Panel modal/view (to show saved contact submissions) -->
+            <div id="admin-inbox-modal" class="inbox-modal" style="display: none;">
+                <div class="inbox-modal-content">
+                    <div class="inbox-header">
+                        <h3><i data-lucide="database"></i> Local Submission Storage</h3>
+                        <button id="btn-close-inbox"><i data-lucide="x"></i></button>
+                    </div>
+                    <div class="inbox-body" id="inbox-messages-list">
+                        <!-- Message items injected here -->
+                        <div class="empty-inbox-msg">No submissions recorded yet. Try submitting the contact form!</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Specifications Modals -->
+    <div id="project-modal" class="project-modal" style="display: none;">
+        <div class="p-modal-content">
+            <button class="p-modal-close" onclick="closeProjectModal()"><i data-lucide="x"></i></button>
+            <div id="project-modal-details">
+                <!-- Dynamic Content Injection -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 8. Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <h3>KARTHICK N</h3>
+                <p>Creating functional, user-centric, and robust applications from Chennai.</p>
+            </div>
+            
+            <div class="footer-right">
+                <div class="footer-socials">
+                    <a href="mailto:nkarthick1827@gmail.com" title="Email"><i data-lucide="mail"></i></a>
+                    <a href="tel:+916369559824" title="Call"><i data-lucide="phone"></i></a>
+                    <a href="https://github.com" target="_blank" title="GitHub"><i data-lucide="github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i data-lucide="linkedin"></i></a>
+                </div>
+                <p class="copyright">&copy; 2026 Karthick N. Built with passion & vanilla web standards.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Injection -->
+    <script src="script.js"></script>
+</body>
+</html>
